@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="atm">
+        <div class="screen">
+            <p id="message">Welcome to the ATM</p>
+            <p id="static-info"></p>
+        </div>
+        <div class="keypad">
+            <input type="password" id="pin-input" placeholder="Enter PIN">
+            <button onclick="atm.enterPin()">Enter</button>
+        </div>
+        <div class="actions">
+            <input type="number" id="amount-input" placeholder="Enter amount">
+            <button onclick="atm.withdraw()">Withdraw</button>
+            <button onclick="atm.showInfo()">Show Info</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
